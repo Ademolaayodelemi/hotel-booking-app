@@ -1,3 +1,7 @@
+Third party Packages (Check for more details in package.json under "dependencies")
+Fontawesome,
+react-date-range
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
